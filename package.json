@@ -1,14 +1,14 @@
 {
-  "name": "rohit-portfolio",
+  "name": "chandan-portfolio",
   "version": "1.0.0",
-  "description": "Rohit's full-stack developer portfolio",
+  "description": "Chandan's full-stack developer portfolio",
   "main": "server/server.js",
   "scripts": {
     "start": "node server/server.js",
     "dev": "node server/server.js"
   },
   "keywords": [],
-  "author": "Rohit",
+  "author": "Chandan",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

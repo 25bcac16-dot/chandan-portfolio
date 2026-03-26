@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   ROHIT — Portfolio Script
+   CHANDAN — Portfolio Script
    Canvas Animation | Smooth Scroll | Contact Form
    ═══════════════════════════════════════════════════════ */
 
